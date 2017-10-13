@@ -1,0 +1,12 @@
+从头搭建的一套 webpack react redux es6 react-router 脚手架
+
+引用了 antd-design 组件库
+
+开发环境 使用的 webpack-dev-middleware webpack-hot-middleware 进行热更新
+
+启动项目：
+    1， npm install
+    2,  npm start
+
+生产环境发布包：
+     npm run build
