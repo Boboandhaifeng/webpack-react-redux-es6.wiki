@@ -12,16 +12,12 @@ fork到你的账号，或者 download 项目到本地
 1. 安装依赖包，已经解决了一些依赖包安装最新版可能出现的bug，如果还有问题，可以看相关社区的issue。
 
     `npm install 或者cnpm install`
-1. 
-1. 
-1、 
+2. 运行demo。
 
-2、运行demo。
+   `npm start`
+3. 将会自动打开浏览器。
+4. 生成部署包
 
-`npm start`
-3、将会自动打开浏览器.
+    `npm run build`
 
-4、生成部署包
-
-`npm run build`
 
