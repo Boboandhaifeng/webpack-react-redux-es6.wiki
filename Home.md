@@ -1,3 +1,5 @@
+
+***
 # 热更新、ES6/7、LESS、Router4.x、redux、webpack3.x、antd
 ## 简介
 **此脚手架集成了react开发常用技术栈，且其中的webpack、router、browser-sync等(工具库插件)基本为目前(2017/10/17)最新版本。**
@@ -21,7 +23,7 @@ fork到你的账号，或者 download 项目到本地
     `npm run build`
 
 ### 项目结构
-
+```text
 ├─.babelrc
 ├─.gitignore
 ├─README.md
