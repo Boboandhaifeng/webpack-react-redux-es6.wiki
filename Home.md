@@ -20,4 +20,27 @@ fork到你的账号，或者 download 项目到本地
 
     `npm run build`
 
+### 项目结构
 
+├─.babelrc
+├─.gitignore
+├─README.md
+├─index.html      // 首页模板
+├─package.json
+├─src             // 源文件
+|  ├─index.js     // 入口
+|  ├─routes.js    // 路由
+|  ├─style.css
+|  ├─utils        // 工具库文件
+|  ├─store        // 创建 redux store
+|  ├─public       // css 等公用文件
+|  ├─pages        // 页面
+|  ├─logic        // 逻辑 reducer action
+|  ├─lib          // 第三方库
+|  ├─components   // 自定义组件
+├─build
+|   ├─dev.js
+|   ├─prod.js
+|   ├─webpack.base.conf.js
+|   ├─webpack.dev.conf.js
+|   └webpack.prod.conf.js
